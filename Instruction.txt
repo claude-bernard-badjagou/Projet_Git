@@ -1,0 +1,34 @@
+Objective
+Now that you've learned the basics of Git and how to connect a local repository to GitHub, practice the full workflow on your own. Take a screenshot for each step below, then compile them into a document or push them to a GitHub repo.
+
+
+Instructions
+Create a folder called learn_git.
+cd into the learn_git folder.
+Create a file called third.txt.
+Initialize an empty Git repository.
+Add third.txt to the staging area.
+Commit with the message "adding third.txt".
+Check your commit history using git log.
+Create another file called fourth.txt.
+9. Add fourth.txt to the staging area.
+Commit with the message "adding fourth.txt".
+Remove the third.txt file.
+Add this change to the staging area using git add .
+Commit with the message "removing third.txt".
+Check your commit history again using git log. 
+Create a new empty repository on GitHub called learn-git-checkpoint.
+Connect your local repository to the GitHub repository using git remote add.
+Push your local commits to GitHub using git push.
+Confirm on GitHub that your commit history (third.txt, fourth.txt, removal of third.txt) appears correctly in the repository.
+
+CriteriaAll questions are rated from 1 to 5
+Checkpoint asessment
+
+Technical mastery
+
+Work quality
+
+Problem resolution
+
+Deadline (Automatic Note 0 Or 5 )
