@@ -2,7 +2,7 @@ Objective
 Now that you've learned the basics of Git and how to connect a local repository to GitHub, practice the full workflow on your own. Take a screenshot for each step below, then compile them into a document or push them to a GitHub repo.
 
 
-Instructions
+Procedure
 Create a folder called learn_git.
 cd into the learn_git folder.
 Create a file called third.txt.
