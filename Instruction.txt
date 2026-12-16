@@ -22,13 +22,5 @@ Connect your local repository to the GitHub repository using git remote add.
 Push your local commits to GitHub using git push.
 Confirm on GitHub that your commit history (third.txt, fourth.txt, removal of third.txt) appears correctly in the repository.
 
-CriteriaAll questions are rated from 1 to 5
-Checkpoint asessment
-
-Technical mastery
-
-Work quality
-
-Problem resolution
-
-Deadline (Automatic Note 0 Or 5 )
+Comment accéder au dataset du projet ?
+Veuillez me revenir.
